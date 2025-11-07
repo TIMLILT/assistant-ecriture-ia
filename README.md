@@ -66,7 +66,7 @@ Application web qui utilise l'intelligence artificielle pour corriger et amélio
 
 ```bash
 
-git clone https://github.com/VOTRE-USERNAME/assistant-ecriture-ia.git
+git clone https://github.com/TIMLILT/assistant-ecriture-ia.git
 
 cd assistant-ecriture-ia
 
