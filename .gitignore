@@ -1,0 +1,35 @@
+
+
+# Dépendances
+node_modules/
+*/node_modules/
+
+# Variables d'environnement (IMPORTANT - NE JAMAIS COMMIT LES CLÉS API)
+.env
+.env.local
+.env.production
+.env.test
+server/.env
+client/.env
+
+# Fichiers de build
+dist/
+build/
+*/dist/
+*/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.temp
